@@ -33,4 +33,4 @@ Leibniz International Proceedings in Informatics (LIPIcs). 2025, 64:1–64:20. [
 
 * * *
 
-Want to see something [non-mathematical](./misc.html)?
+<!-- Want to see something [non-mathematical](./misc.html)? -->
