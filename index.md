@@ -14,10 +14,14 @@ Previously, I earned a B.S. in Mathematical Sciences from [KAIST](https://mathsc
 
 ## Publications
 
-### Reveiwed Conference Papers
+### Reviewed Journal Articles
 
-[1] Donghan Kim, Woojin Kim, and Wonjun Lee. “Super-Polynomial Growth of the Generalized Persistence Diagram”. In: _41st International Symposium on Computational Geometry (SoCG 2025)_. Vol. 332.
-Leibniz International Proceedings in Informatics (LIPIcs). 2025, 64:1–64:20. [DOI access](https://doi.org/10.4230/LIPIcs.SoCG.2025.64). Selected as a quality paper; invited for the SoCG 2025 special issue of Journal of Computational Geometry.
+[1] Donghan Kim, Woojin Kim, and Wonjun Lee. Super-Polynomial Growth of the Generalized Persistence Diagram. _Journal of Computational Geometry (SoCG 2025)_. 17(2):155–192, 2026.  [DOI access](https://doi.org/10.20382/jocg.v17i2a5).
+
+### Reviewed Conference Papers
+
+[1] Donghan Kim, Woojin Kim, and Wonjun Lee. Super-Polynomial Growth of the Generalized Persistence Diagram. In _41st International Symposium on Computational Geometry (SoCG 2025)_, volume 332 of
+Leibniz International Proceedings in Informatics (LIPIcs), pages 64:1–64:20. 2025.  [DOI access](https://doi.org/10.4230/LIPIcs.SoCG.2025.64). 
 
 * * *
 
@@ -25,11 +29,11 @@ Leibniz International Proceedings in Informatics (LIPIcs). 2025, 64:1–64:20. [
 
 ### Presentation Slides
 
--   “_Super-Polynomial Growth of the Generalized Persistence Diagram_,” The 41st International Symposium on Computational Geometry (SoCG 2025), Kanazawa, Japan. [Slides](assets/documents/WonjunLee_Presentation_SuperPolynomial-Growth-of-the-GPD.pdf)
+-   “Super-Polynomial Growth of the Generalized Persistence Diagram,” The 41st International Symposium on Computational Geometry (SoCG 2025), Kanazawa, Japan. [Slides](assets/documents/WonjunLee_Presentation_SuperPolynomial-Growth-of-the-GPD.pdf)
 
 ### Posters
 
--   “_Super-Polynomial Growth of the Generalized Persistence Diagram_,” The Geometric Realization of AATRN, Chicago, IL, USA. [Poster (revised)](assets/documents/WonjunLee_Poster_SuperPolynomial-Growth-of-the-GPD.pdf)
+-   “Super-Polynomial Growth of the Generalized Persistence Diagram,” The Geometric Realization of AATRN, Chicago, IL, USA. [Poster (revised)](assets/documents/WonjunLee_Poster_SuperPolynomial-Growth-of-the-GPD.pdf)
 
 * * *
 
