@@ -16,7 +16,7 @@ Previously, I earned a B.S. in Mathematical Sciences from [KAIST](https://mathsc
 
 ### Reviewed Journal Articles
 
-[1] Donghan Kim, Woojin Kim, and Wonjun Lee. Super-Polynomial Growth of the Generalized Persistence Diagram. _Journal of Computational Geometry (SoCG 2025)_. 17(2):155–192, 2026.  [DOI access](https://doi.org/10.20382/jocg.v17i2a5).
+[1] Donghan Kim, Woojin Kim, and Wonjun Lee. Super-Polynomial Growth of the Generalized Persistence Diagram. _Journal of Computational Geometry_. 17(2):155–192, 2026.  [DOI access](https://doi.org/10.20382/jocg.v17i2a5).
 
 ### Reviewed Conference Papers
 
